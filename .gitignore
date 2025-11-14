@@ -3,3 +3,5 @@ venv311/
 __pycache__/
 *.pyc
 *.pth
+outputs/*.mp4
+videos/*.mp4
