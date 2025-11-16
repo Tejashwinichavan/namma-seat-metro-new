@@ -1,0 +1,17 @@
+version: '3.8'
+services:
+backend:
+build: ./backend
+volumes:
+- ./data:/app/data
+- ./yolov8n.pt:/app/yolov8n.pt
+ports:
+- '8000:8000'
+web:
+build: ./web
+volumes:
+- ./web:/app
+ports:
+- '5173:5173'
+depends_on:
+- backend
