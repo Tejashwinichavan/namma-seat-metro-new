@@ -24,3 +24,14 @@ data/
 *.njsproj
 *.sln
 *.sw?
+# Large folders to exclude
+data/
+videos/
+outputs/
+training/
+rois/
+eval/
+
+# Environment
+venv/
+venv311/
